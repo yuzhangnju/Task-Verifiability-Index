@@ -1,8 +1,8 @@
 # Task Verifiability Index (TVI) Dataset
 
-This repository hosts the Task Verifiability Index (TVI) data constructed in:
+This repository hosts the working paper and the Task Verifiability Index (TVI) dataset constructed in:
 
-> Zhang, Y. (2026). *Task Verifiability and the Labor Market Impact of Artificial Intelligence*. arXiv working paper (v1.2). [link to be added]
+> Zhang, Y. (2026). *Task Verifiability and the Labor Market Impact of Artificial Intelligence*. Working paper. [[PDF](Task_Verifiability_and_AI_Labor_Market.pdf)]
 
 TVI measures how cheaply the quality of a work task's output can be verified in real production settings. It covers all **19,265** O*NET task statements across **923** eight-digit O*NET-SOC occupations. This is the same task inventory used by Eloundou et al. (2024), *"GPTs are GPTs"*.
 
@@ -10,11 +10,12 @@ TVI measures how cheaply the quality of a work task's output can be verified in 
 
 | File | Rows | Description |
 |---|---|---|
+| [`Task_Verifiability_and_AI_Labor_Market.pdf`](Task_Verifiability_and_AI_Labor_Market.pdf) | — | Working paper (PDF) |
 | `data/tvi_task_level.csv` | 19,265 | Task-level scores on five dimensions, the composite TVI, and the model's rationale |
 | `data/tvi_occupation_level.csv` | 923 | Occupation-level TVI (weighted mean of task scores) |
 | `TVI_rubric_prompt.md` | — | Full scoring rubric and prompt |
 
-All files are UTF-8 CSV.
+All data files are UTF-8 CSV.
 
 ## Construction
 
